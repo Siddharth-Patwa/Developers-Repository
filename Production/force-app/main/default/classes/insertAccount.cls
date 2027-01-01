@@ -1,9 +1,6 @@
 public with sharing class insertAccount 
 { 
-    public static void checkgit ()
-    {
-
-    }
+    
    public static void updateChildRecordsDynamic(List<Account> newAccounts, Map<Id, Account> oldMap)
 {
     Set<Id> accountIds = new Set<Id>();
